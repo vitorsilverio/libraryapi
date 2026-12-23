@@ -9,7 +9,7 @@ pymarc = "==5.4.0"
 uvicorn = {version = "==0.52.3", extras = ["standard"]}
 xmltodict = "==1.0.4"
 zeep = {version = "==5.0.0", extras = ["async"]}
-httpx = "==0.28.1"
+httpx = "==0.29.0"
 
 [dev-packages]
 pre-commit = "==4.6.1"

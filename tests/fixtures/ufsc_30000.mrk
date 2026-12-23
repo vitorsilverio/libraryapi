@@ -1,0 +1,17 @@
+=LDR       nam a22      a 4500
+=001  42
+=003  BR-FlUSC
+=005  20260120093900.0
+=008  121018q19uu\\\\spbad\\f\\\\\\000\0\por
+=040  \\$aBR-FlUSC$cBR-FlUSC
+=090  \\$a796.091.2$bH462t
+=100  1\$aHegedüs, Jorge de
+=245  10$aTreinamento esportivo /$c[Jorge de Hegedus].
+=250  \\$a1. ed.
+=260  \\$aSão Paulo :$bEsporte e Educação,$c[19--].
+=300  \\$a74 p. :$bil., tabs., gráfs. ;$c21 cm
+=504  \\$aBibliografia: p. 71-74.
+=650  04$aExercícios físicos
+=650  04$aMusculação
+=830  \0$aEducação física escolar
+

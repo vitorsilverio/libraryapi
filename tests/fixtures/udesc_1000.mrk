@@ -1,0 +1,19 @@
+=LDR       nam a22      a 4500
+=001  42
+=003  BR-FlUES
+=005  20200624082200.0
+=008  970819s1992\\\\prba\\\\r\\\\s000\0\por\d
+=020  \\$a(Broch.)
+=035  \\$a0005-38060
+=040  \\$aBIBLIODATA$bpor
+=082  04$a633.8952
+=090  \\$a633.8952$bP436s
+=100  1\$aPereira, Jomar da Paes.
+=245  10$aSeringueira:$bformacao de mudas, manejo e perspectivas no noroeste do Parana /$cJomar da Paes Pereira.-
+=260  \\$aLondrina:$bInstituto Agronomico do Parana,$c1992.
+=300  \\$a60p.:$bil. (algumas color.)-
+=490  0\$aIAPAR. Circular ;$n70
+=504  \\$aBibliografia : p. 55-60.
+=650  04$aSeringueira$xCultivo
+=650  04$aSeringueira$zParaná
+

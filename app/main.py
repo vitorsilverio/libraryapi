@@ -7,7 +7,6 @@ import app.error as error
 import app.util as util
 from libraryapi.pergamum import PergamumDownloader
 
-
 app = FastAPI()
 pergamumDownloader = PergamumDownloader()
 error.configure(app)

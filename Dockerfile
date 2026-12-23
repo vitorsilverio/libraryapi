@@ -1,4 +1,4 @@
-FROM python:3.13-slim-trixie AS builder
+FROM python:3.15-slim-trixie AS builder
 # This stage installs gcc to compile all python modules that requires it.
 # We don't need gcc in final stage
 
@@ -7,12 +7,15 @@ WORKDIR /app
 RUN apt-get update && \
     apt-get install -y --no-install-recommends build-essential
 
-COPY Pipfile .
-RUN pip install pipenv
+RUN pip install --no-cache-dir poetry==2.5.3
 RUN python -m venv /venv
-RUN . /venv/bin/activate && pipenv install --deploy
 
-FROM python:3.13-slim-trixie
+COPY pyproject.toml poetry.lock ./
+# With /venv active, Poetry installs into it. Only runtime dependencies,
+# exactly as locked in poetry.lock.
+RUN . /venv/bin/activate && poetry install --only main --no-root --no-interaction
+
+FROM python:3.15-slim-trixie
 # this stage contains the final code
 
 WORKDIR /app

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+      <Dados_marc>
+                  <paragrafo>001</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>UD000148481</descricao>
+                  <paragrafo>003</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>BR-FlUES </descricao>
+                  <paragrafo>005</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>20230113161100.0 </descricao>
+                  <paragrafo>008</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>060307s2005    rjb           000 0 por d </descricao>
+                  <paragrafo>020</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>$a 8520004741 (broch.)    </descricao>
+                  <paragrafo>040</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>$a BR-FlUES    $b por    $c BR-FlUES    $d BlRjFGVB    </descricao>
+                  <paragrafo>041</paragrafo>
+                  <indicador>1   </indicador>
+                  <descricao>$a por    $h ger    </descricao>
+                  <paragrafo>082</paragrafo>
+                  <indicador>0  4 </indicador>
+                  <descricao>$a 193    </descricao>
+                  <paragrafo>090</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>$a 193    $b N677a    $c 14.ed.   </descricao>
+                  <paragrafo>100</paragrafo>
+                  <indicador>1   </indicador>
+                  <descricao>$a Nietzsche, Friedrich Wilhelm,   $d 1844-1900 </descricao>
+                  <paragrafo>240</paragrafo>
+                  <indicador>0  0 </indicador>
+                  <descricao>$a Also sprach Zarathustra: ein buch fur alle und keinen.   $l Português    </descricao>
+                  <paragrafo>245</paragrafo>
+                  <indicador>1  0 </indicador>
+                  <descricao>$a Assim falou Zaratustra :  $b um livro para todos e para ninguém /  $c Friedrich W. Nietzsche ; tradução Mario da Silva.   </descricao>
+                  <paragrafo>250</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>$a 14.ed. -  </descricao>
+                  <paragrafo>260</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>$a Rio de Janeiro :  $b Civilização Brasileira,   $c 2005.   </descricao>
+                  <paragrafo>300</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>$a 381 p. ;  $c 21 cm    </descricao>
+      <paragrafo>650</paragrafo>
+      <indicador>0  4 </indicador>
+      <descricao>$a Filosofia alemã </descricao>
+      </Dados_marc>

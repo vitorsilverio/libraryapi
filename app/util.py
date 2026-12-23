@@ -1,6 +1,6 @@
 import xml.etree.ElementTree as ET
+from collections.abc import Callable
 from io import BytesIO
-from typing import Callable
 
 import pymarc  # type: ignore
 from fastapi.responses import Response

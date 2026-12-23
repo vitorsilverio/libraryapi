@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+      <Dados_marc>
+                  <paragrafo>001</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>MH000022048</descricao>
+                  <paragrafo>005</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>20240611151300.0 </descricao>
+                  <paragrafo>008</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>970823s1987    spba    r     000 0 por d </descricao>
+                  <paragrafo>020</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>$a 8521302525    &lt;br&gt;$a (Broch.)    </descricao>
+                  <paragrafo>035</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>$a 0014-45860    </descricao>
+                  <paragrafo>082</paragrafo>
+                  <indicador>0  4 </indicador>
+                  <descricao>$a 709.04    </descricao>
+                  <paragrafo>090</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>$a 709.04    $b S941d    $c 3.ed.   </descricao>
+                  <paragrafo>100</paragrafo>
+                  <indicador>1   </indicador>
+                  <descricao>$a Subirats, Eduardo,    $d 1947-    </descricao>
+                  <paragrafo>245</paragrafo>
+                  <indicador>1  0 </indicador>
+                  <descricao>$a Da vanguarda ao pos-moderno /  $c Eduardo Subirats ; tradução de Luiz Carlos Daher, Adelia Bezerra de Meneses e Beatriz A. Cannabrava.-   </descricao>
+                  <paragrafo>250</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>$a 3. ed.-   </descricao>
+                  <paragrafo>260</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>$a São Paulo:   $b Nobel,   $c 1987.   </descricao>
+                  <paragrafo>300</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>$a 121p.:   $b il.-   </descricao>
+      <paragrafo>650</paragrafo>
+      <indicador>0  4  &lt;br&gt; 0  4  &lt;br&gt; 0  4 </indicador>
+      <descricao>$a Vanguarda (Estética) &lt;br&gt;$a Pós-modernismo &lt;br&gt;$a Modernismo (Arte) </descricao>
+      </Dados_marc>

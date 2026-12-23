@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<definitions xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tns="urn:ws_consultaswsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns="http://schemas.xmlsoap.org/wsdl/" targetNamespace="urn:ws_consultaswsdl">
+<types>
+<xsd:schema targetNamespace="urn:ws_consultaswsdl"
+>
+ <xsd:import namespace="http://schemas.xmlsoap.org/soap/encoding/" />
+ <xsd:import namespace="http://schemas.xmlsoap.org/wsdl/" />
+</xsd:schema>
+</types>
+<message name="ws_consultasRequest">
+  <part name="coluna1" type="xsd:string" />
+  <part name="ordenacao" type="xsd:string" />
+  <part name="data_ini" type="xsd:int" />
+  <part name="biblioteca" type="xsd:string" />
+  <part name="tipo_obra" type="xsd:string" />
+  <part name="termo1" type="xsd:string" />
+  <part name="colecao" type="xsd:string" /></message>
+<message name="ws_consultasResponse">
+  <part name="return" type="xsd:string" /></message>
+<message name="ws_consultas_completoRequest">
+  <part name="biblioteca" type="xsd:string" />
+  <part name="cod_tipo_obra" type="xsd:string" />
+  <part name="tipo_termos" type="xsd:string" />
+  <part name="coluna1" type="xsd:string" />
+  <part name="termo1" type="xsd:string" />
+  <part name="operador2" type="xsd:string" />
+  <part name="coluna2" type="xsd:string" />
+  <part name="termo2" type="xsd:string" />
+  <part name="operador3" type="xsd:string" />
+  <part name="coluna3" type="xsd:string" />
+  <part name="termo3" type="xsd:string" />
+  <part name="comparacao" type="xsd:string" />
+  <part name="data_ini" type="xsd:int" />
+  <part name="data_fin" type="xsd:int" />
+  <part name="cod_idioma" type="xsd:string" />
+  <part name="cod_local" type="xsd:string" />
+  <part name="cod_localizacao" type="xsd:int" />
+  <part name="cod_categoria" type="xsd:string" />
+  <part name="cod_colecao" type="xsd:string" />
+  <part name="exibe_exemplares" type="xsd:string" />
+  <part name="bib_virtual" type="xsd:string" />
+  <part name="cod_pessoa_login" type="xsd:int" />
+  <part name="modo_ordenar" type="xsd:string" />
+  <part name="auxiliar" type="xsd:string" />
+  <part name="campus" type="xsd:string" /></message>
+<message name="ws_consultas_completoResponse">
+  <part name="return" type="xsd:string" /></message>
+<message name="dados_acervoRequest">
+  <part name="codigo_acervo_temp" type="xsd:int" /></message>
+<message name="dados_acervoResponse">
+  <part name="return" type="xsd:string" /></message>
+<message name="busca_marcRequest">
+  <part name="codigo_acervo_temp" type="xsd:int" /></message>
+<message name="busca_marcResponse">
+  <part name="return" type="xsd:string" /></message>
+<message name="busca_exemplaresRequest">
+  <part name="codigo_acervo_temp" type="xsd:int" /></message>
+<message name="busca_exemplaresResponse">
+  <part name="return" type="xsd:string" /></message>
+<message name="busca_referenciaRequest">
+  <part name="codigo_acervo_temp" type="xsd:int" /></message>
+<message name="busca_referenciaResponse">
+  <part name="return" type="xsd:string" /></message>
+<message name="ws_consultas_brdRequest">
+  <part name="ID_ESCOLA" type="xsd:string" /></message>
+<message name="ws_consultas_brdResponse">
+  <part name="return" type="xsd:string" /></message>
+<message name="ws_consultas_brd_fastRequest">
+  <part name="ID_ESCOLA" type="xsd:string" /></message>
+<message name="ws_consultas_brd_fastResponse">
+  <part name="return" type="xsd:string" /></message>
+<message name="dados_acervo_brdRequest">
+  <part name="ID_LIVRO" type="xsd:int" />
+  <part name="ID_ESCOLA1" type="xsd:int" /></message>
+<message name="dados_acervo_brdResponse">
+  <part name="return" type="xsd:string" /></message>
+<message name="ws_trabalhos_academicosRequest">
+  <part name="escola_associada" type="xsd:string" />
+  <part name="professor_responsavel" type="xsd:string" />
+  <part name="curso" type="xsd:string" />
+  <part name="disciplina" type="xsd:string" />
+  <part name="tipo_ano" type="xsd:string" />
+  <part name="ano" type="xsd:string" />
+  <part name="chave" type="xsd:string" />
+  <part name="cod_palavra_chave" type="xsd:int" />
+  <part name="desc_palavra_chave" type="xsd:string" /></message>
+<message name="ws_trabalhos_academicosResponse">
+  <part name="return" type="xsd:string" /></message>
+<message name="ws_lista_teses_dissertacoesRequest">
+  <part name="id_cod_autoridade" type="xsd:string" />
+  <part name="lista_de_tipos_de_obras" type="xsd:string" /></message>
+<message name="ws_lista_teses_dissertacoesResponse">
+  <part name="return" type="xsd:string" /></message>
+<message name="busca_exemplarRequest">
+  <part name="codigo_exemplar" type="xsd:string" /></message>
+<message name="busca_exemplarResponse">
+  <part name="return" type="xsd:string" /></message>
+<portType name="ws_consultaswsdlPortType">
+  <operation name="ws_consultas">
+    <documentation>ws_consultas</documentation>
+    <input message="tns:ws_consultasRequest"/>
+    <output message="tns:ws_consultasResponse"/>
+  </operation>
+  <operation name="ws_consultas_completo">
+    <documentation>ws_consultas_completo</documentation>
+    <input message="tns:ws_consultas_completoRequest"/>
+    <output message="tns:ws_consultas_completoResponse"/>
+  </operation>
+  <operation name="dados_acervo">
+    <documentation>dados_acervo</documentation>
+    <input message="tns:dados_acervoRequest"/>
+    <output message="tns:dados_acervoResponse"/>
+  </operation>
+  <operation name="busca_marc">
+    <documentation>busca_marc</documentation>
+    <input message="tns:busca_marcRequest"/>
+    <output message="tns:busca_marcResponse"/>
+  </operation>
+  <operation name="busca_exemplares">
+    <documentation>busca_exemplares</documentation>
+    <input message="tns:busca_exemplaresRequest"/>
+    <output message="tns:busca_exemplaresResponse"/>
+  </operation>
+  <operation name="busca_referencia">
+    <documentation>busca_referencia</documentation>
+    <input message="tns:busca_referenciaRequest"/>
+    <output message="tns:busca_referenciaResponse"/>
+  </operation>
+  <operation name="ws_consultas_brd">
+    <documentation>ws_consultas_brd</documentation>
+    <input message="tns:ws_consultas_brdRequest"/>
+    <output message="tns:ws_consultas_brdResponse"/>
+  </operation>
+  <operation name="ws_consultas_brd_fast">
+    <documentation>ws_consultas_brd_fast</documentation>
+    <input message="tns:ws_consultas_brd_fastRequest"/>
+    <output message="tns:ws_consultas_brd_fastResponse"/>
+  </operation>
+  <operation name="dados_acervo_brd">
+    <documentation>dados_acervo_brd</documentation>
+    <input message="tns:dados_acervo_brdRequest"/>
+    <output message="tns:dados_acervo_brdResponse"/>
+  </operation>
+  <operation name="ws_trabalhos_academicos">
+    <documentation>ws_trabalhos_academicos</documentation>
+    <input message="tns:ws_trabalhos_academicosRequest"/>
+    <output message="tns:ws_trabalhos_academicosResponse"/>
+  </operation>
+  <operation name="ws_lista_teses_dissertacoes">
+    <documentation>ws_lista_teses_dissertacoes</documentation>
+    <input message="tns:ws_lista_teses_dissertacoesRequest"/>
+    <output message="tns:ws_lista_teses_dissertacoesResponse"/>
+  </operation>
+  <operation name="busca_exemplar">
+    <documentation>busca_exemplar</documentation>
+    <input message="tns:busca_exemplarRequest"/>
+    <output message="tns:busca_exemplarResponse"/>
+  </operation>
+</portType>
+<binding name="ws_consultaswsdlBinding" type="tns:ws_consultaswsdlPortType">
+  <soap:binding style="rpc" transport="http://schemas.xmlsoap.org/soap/http"/>
+  <operation name="ws_consultas">
+    <soap:operation soapAction="urn:ws_consultaswsdl#ws_consultas" style="rpc"/>
+    <input><soap:body use="encoded" namespace="urn:ws_consultaswsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></input>
+    <output><soap:body use="encoded" namespace="urn:ws_consultaswsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></output>
+  </operation>
+  <operation name="ws_consultas_completo">
+    <soap:operation soapAction="urn:ws_consultas_completowsdl#ws_consultas_completo" style="rpc"/>
+    <input><soap:body use="encoded" namespace="urn:ws_consultas_completowsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></input>
+    <output><soap:body use="encoded" namespace="urn:ws_consultas_completowsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></output>
+  </operation>
+  <operation name="dados_acervo">
+    <soap:operation soapAction="urn:dados_acervowsdl#dados_acervo" style="rpc"/>
+    <input><soap:body use="encoded" namespace="urn:dados_acervowsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></input>
+    <output><soap:body use="encoded" namespace="urn:dados_acervowsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></output>
+  </operation>
+  <operation name="busca_marc">
+    <soap:operation soapAction="urn:busca_marcwsdl#busca_marc" style="rpc"/>
+    <input><soap:body use="encoded" namespace="urn:busca_marcwsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></input>
+    <output><soap:body use="encoded" namespace="urn:busca_marcwsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></output>
+  </operation>
+  <operation name="busca_exemplares">
+    <soap:operation soapAction="urn:busca_exemplareswsdl#busca_exemplares" style="rpc"/>
+    <input><soap:body use="encoded" namespace="urn:busca_exemplareswsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></input>
+    <output><soap:body use="encoded" namespace="urn:busca_exemplareswsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></output>
+  </operation>
+  <operation name="busca_referencia">
+    <soap:operation soapAction="urn:busca_referenciawsdl#busca_referencia" style="rpc"/>
+    <input><soap:body use="encoded" namespace="urn:busca_referenciawsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></input>
+    <output><soap:body use="encoded" namespace="urn:busca_referenciawsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></output>
+  </operation>
+  <operation name="ws_consultas_brd">
+    <soap:operation soapAction="urn:ws_consultas_brdwsdl#ws_consultas_brd" style="rpc"/>
+    <input><soap:body use="encoded" namespace="urn:ws_consultas_brdwsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></input>
+    <output><soap:body use="encoded" namespace="urn:ws_consultas_brdwsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></output>
+  </operation>
+  <operation name="ws_consultas_brd_fast">
+    <soap:operation soapAction="urn:ws_consultas_brd_fastwsdl#ws_consultas_brd_fast" style="rpc"/>
+    <input><soap:body use="encoded" namespace="urn:ws_consultas_brd_fastwsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></input>
+    <output><soap:body use="encoded" namespace="urn:ws_consultas_brd_fastwsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></output>
+  </operation>
+  <operation name="dados_acervo_brd">
+    <soap:operation soapAction="urn:dados_acervo_brdwsdl#dados_acervo_brd" style="rpc"/>
+    <input><soap:body use="encoded" namespace="urn:dados_acervo_brdwsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></input>
+    <output><soap:body use="encoded" namespace="urn:dados_acervo_brdwsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></output>
+  </operation>
+  <operation name="ws_trabalhos_academicos">
+    <soap:operation soapAction="urn:ws_trabalhos_academicoswsdl#ws_trabalhos_academicos" style="rpc"/>
+    <input><soap:body use="encoded" namespace="urn:ws_trabalhos_academicoswsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></input>
+    <output><soap:body use="encoded" namespace="urn:ws_trabalhos_academicoswsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></output>
+  </operation>
+  <operation name="ws_lista_teses_dissertacoes">
+    <soap:operation soapAction="urn:ws_lista_teses_dissertacoeswsdl#ws_lista_teses_dissertacoes" style="rpc"/>
+    <input><soap:body use="encoded" namespace="urn:ws_lista_teses_dissertacoeswsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></input>
+    <output><soap:body use="encoded" namespace="urn:ws_lista_teses_dissertacoeswsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></output>
+  </operation>
+  <operation name="busca_exemplar">
+    <soap:operation soapAction="urn:busca_exemplarwsdl#busca_exemplar" style="rpc"/>
+    <input><soap:body use="encoded" namespace="urn:busca_exemplarwsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></input>
+    <output><soap:body use="encoded" namespace="urn:busca_exemplarwsdl" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/></output>
+  </operation>
+</binding>
+<service name="ws_consultaswsdl">
+  <port name="ws_consultaswsdlPort" binding="tns:ws_consultaswsdlBinding">
+    <soap:address location="https://pergamumweb.udesc.br:6000/pergamum/web_service/servidor_ws.php"/>
+  </port>
+</service>
+</definitions>

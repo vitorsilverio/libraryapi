@@ -1,21 +1,16 @@
 repos:
-  - repo: https://github.com/charliermarsh/ruff-pre-commit
-    # Ruff version.
-    rev: 'v0.0.263'
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    # Keep in step with the ruff version in pyproject.toml.
+    rev: v0.17.8
     hooks:
-      - id: ruff 
+      - id: ruff-check
         name: ruff - linter
         args: [ --fix, --exit-non-zero-on-fix ]
-
-  - repo: https://github.com/asottile/pyupgrade
-    rev: v3.3.2
-    hooks:
-      - id: pyupgrade
-        args: [--py36-plus]
-        name: pyupgrade - upgrade python syntax
+      - id: ruff-format
+        name: ruff - formatter
 
   - repo: https://github.com/pre-commit/mirrors-mypy
-    rev: v1.2.0
+    rev: v2.5.0
     hooks:
       - id: mypy
         name: mypy - optional static type checker
@@ -24,8 +19,8 @@ repos:
     hooks:
       - id: pytest
         name:  pytest - unit tests
-        entry: pipenv run pytest tests --disable-warnings
-        stages: [commit]
+        entry: poetry run pytest
+        stages: [pre-commit]
         types: [python]
         language: system
         pass_filenames: false

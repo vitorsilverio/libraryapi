@@ -1,7 +1,6 @@
 # libraryapi
 
 ![deploy](https://github.com/vitorsilverio/libraryapi/actions/workflows/deploy.yml/badge.svg)
-![lint](https://github.com/vitorsilverio/libraryapi/actions/workflows/lint.yml/badge.svg)
 ![Snyk](https://github.com/vitorsilverio/libraryapi/actions/workflows/snyk.yml/badge.svg)
 ![CodeQL Analysis](https://github.com/vitorsilverio/libraryapi/actions/workflows/codeql-analysis.yml/badge.svg)
 ![Tests](https://github.com/vitorsilverio/libraryapi/actions/workflows/ci.yml/badge.svg)
@@ -21,12 +20,10 @@ If you use an instance of Pergamum version 10 or you want to use a JavaScript to
 
 ### Locally
 
-- Make sure you have Python 3.12+ installed. You may have to prefix `pip` and `uvicorn` commands with `python3.12 -m` if you have more than one Python interpreter.
-- Install [Pipenv](https://pipenv.pypa.io/) with pip: `pip install --user pipenv`
-- In Ubuntu 22.04: `export SETUPTOOLS_USE_DISTUTILS=stdlib`
-- `pipenv install --deploy`
-- `pipenv shell`
-- `uvicorn app.main:app --port 80` append `--reload` if you are developing and change the port
+- Make sure you have Python 3.15+ installed. You may have to prefix `pip` and `uvicorn` commands with `python3.15 -m` if you have more than one Python interpreter.
+- Install [Poetry](https://python-poetry.org/docs/#installation)
+- `poetry install --only main --no-root`
+- `poetry run uvicorn app.main:app --port 80` append `--reload` if you are developing and change the port
 
 ## Endpoints and services
 

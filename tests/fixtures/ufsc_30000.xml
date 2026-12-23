@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+      <Dados_marc>
+                  <paragrafo>001</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>30000</descricao>
+                  <paragrafo>003</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>BR-FlUSC </descricao>
+                  <paragrafo>005</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>20260120093900.0 </descricao>
+                  <paragrafo>008</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>121018q19uu    spbad  f##   #000 0#por## </descricao>
+                  <paragrafo>040</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>$a BR-FlUSC $c BR-FlUSC </descricao>
+                  <paragrafo>090</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>$a 796.091.2    $b H462t    </descricao>
+                  <paragrafo>100</paragrafo>
+                  <indicador>1   </indicador>
+                  <descricao>$a Hegedüs, Jorge de    </descricao>
+                  <paragrafo>245</paragrafo>
+                  <indicador>1  0 </indicador>
+                  <descricao>$a Treinamento esportivo /  $c [Jorge de Hegedus].   </descricao>
+                  <paragrafo>250</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>$a 1. ed. </descricao>
+                  <paragrafo>260</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>$a São Paulo :  $b Esporte e Educação,   $c [19--].   </descricao>
+                  <paragrafo>300</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>$a 74 p. :  $b il., tabs., gráfs. ;  $c 21 cm    </descricao>
+                  <paragrafo>504</paragrafo>
+                  <indicador>   </indicador>
+                  <descricao>$a Bibliografia: p. 71-74. </descricao>
+                  <paragrafo>650</paragrafo>
+                  <indicador>0  4  &lt;br&gt; 0  4 </indicador>
+                  <descricao>$a Exercícios físicos &lt;br&gt;$a Musculação </descricao>
+      <paragrafo>830</paragrafo>
+      <indicador>  0 </indicador>
+      <descricao>$a Educação física escolar    </descricao>
+      </Dados_marc>

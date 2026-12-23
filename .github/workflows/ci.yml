@@ -39,6 +39,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+      actions: write
     steps:
       - name: Dependabot metadata
         id: metadata
@@ -52,4 +53,9 @@ jobs:
         run: gh pr merge --merge "$PR_URL"
         env:
           PR_URL: ${{github.event.pull_request.html_url}}
+          GITHUB_TOKEN: ${{secrets.GITHUB_TOKEN}}
+      # The merge above doesn't trigger "push" workflows, so publish the image here.
+      - name: Publish Docker image
+        run: gh workflow run deploy.yml --ref main --repo "$GITHUB_REPOSITORY"
+        env:
           GITHUB_TOKEN: ${{secrets.GITHUB_TOKEN}}

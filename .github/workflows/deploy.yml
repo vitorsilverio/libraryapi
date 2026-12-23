@@ -11,6 +11,13 @@ on:
       - main
     tags:
       - '*'
+  # Merges made by the Dependabot job use GITHUB_TOKEN, which never starts
+  # "push" workflows, so that job starts this one explicitly.
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   push_to_registry:

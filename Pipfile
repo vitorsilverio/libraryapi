@@ -7,7 +7,7 @@ name = "pypi"
 fastapi = "==0.141.1"
 pymarc = "==5.4.0"
 uvicorn = {version = "==0.52.3", extras = ["standard"]}
-xmltodict = "==1.0.4"
+xmltodict = "==1.1.1"
 zeep = {version = "==5.0.0", extras = ["async"]}
 httpx = "==0.28.1"
 

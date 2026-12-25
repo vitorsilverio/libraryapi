@@ -8,7 +8,7 @@ readme = "README.md"
 
 [tool.poetry.dependencies]
 python = "^3.11"
-fastapi = "==0.168.3"
+fastapi = "==0.168.4"
 pymarc = "==5.4.1"
 uvicorn = {version = "==0.58.0", extras = ["standard"]}
 xmltodict = "==1.1.1"

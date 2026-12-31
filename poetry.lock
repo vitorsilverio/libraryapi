@@ -1981,21 +1981,21 @@ test = ["pytest", "pytest-cov"]
 
 [[package]]
 name = "zeep"
-version = "5.0.0"
+version = "5.0.1"
 description = "A Python SOAP client"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "zeep-5.0.0-py3-none-any.whl", hash = "sha256:a4999880b11e9efb45dd4446bbd4252a49dfcbdee77c238d02ecde214c8cd979"},
-    {file = "zeep-5.0.0.tar.gz", hash = "sha256:d8b0a97861dd59b1dc31c58b82a500b07a584e82f7668d5955d995f2527bc5b3"},
+    {file = "zeep-5.0.1-py3-none-any.whl", hash = "sha256:f236657a31f126aacfc06b37781a5632c01a96ca759bbc6efb0648d8575fcbd8"},
+    {file = "zeep-5.0.1.tar.gz", hash = "sha256:34563309c7e7c4cc320bf1d6ce16d28a34abd32936780599fc994905f70c52e2"},
 ]
 
 [package.dependencies]
 attrs = ">=17.2.0"
 httpx = {version = ">=0.15.0", optional = true, markers = "extra == \"async\""}
 isodate = ">=0.5.4"
-lxml = ">=4.6.0"
+lxml = ">=5.0.0"
 packaging = {version = "*", optional = true, markers = "extra == \"async\""}
 platformdirs = ">=1.4.0"
 requests = ">=2.7.0"
@@ -2010,4 +2010,4 @@ xmlsec = ["xmlsec (>=0.6.1)"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.11"
-content-hash = "764bb3869b8cc5c7aa325f1f9c72d78058196233383de742932d68e88456690f"
+content-hash = "9722efc0748f03136fd861b1827ca2ab2867a93006091913ddb4460a09be0479"

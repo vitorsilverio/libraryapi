@@ -367,14 +367,14 @@ files = [
 
 [[package]]
 name = "fastapi"
-version = "0.169.1"
+version = "0.170.2"
 description = "FastAPI framework, high performance, easy to learn, fast to code, ready for production"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "fastapi-0.169.1-py3-none-any.whl", hash = "sha256:36fc8b54417050d6f22dda732c604764e0a433130430019cca8b9ade5ebca995"},
-    {file = "fastapi-0.169.1.tar.gz", hash = "sha256:2c3bdf812f96a5c4da374312e888acf53616422f1bd37245ad012d8fd8fb1538"},
+    {file = "fastapi-0.170.2-py3-none-any.whl", hash = "sha256:2ca4cbef1a1bcc0a948802a65b713d07edd2bc47c47fcca001cc8b7926738b15"},
+    {file = "fastapi-0.170.2.tar.gz", hash = "sha256:fc899877963fd03556655e6cd7b470f232911b9d156c00c4cfed686858d58efa"},
 ]
 
 [package.dependencies]
@@ -2011,4 +2011,4 @@ xmlsec = ["xmlsec (>=0.6.1)"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.11"
-content-hash = "cde0e2bcf8a11a2f9e9312324b5cf0215aadc54f79a95dc6c53731671ee83b0e"
+content-hash = "4636db45d5868668a67e1e1e612198e38a6898a69c79d80bbcca29c3bde94b4f"
